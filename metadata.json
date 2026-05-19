@@ -1,0 +1,6 @@
+{
+  "name": "Controle de Contas a Pagar e Receber",
+  "description": "Aplicativo de alta fidelidade para controle financeiro, permitindo gerenciar contas a pagar, contas a receber, status de pagamento, filtros rápidos e cálculo de saldos em tempo real.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
